@@ -10,3 +10,16 @@ build/
 local.properties
 google-services.json
 .backups/
+.vercel/
+/vercel-production*.env
+
+# Keep local signing keys and service-account credentials out of Git.
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+firebase-admin*.json
+service-account*.json
+serviceAccountKey*.json
